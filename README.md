@@ -1,4 +1,6 @@
-LINK AL FILTRO ONLINE: https://www.pathofexile.com/account/view-profile/iCreppy-7252/item-filters (actualizado: 27-11-2026)
+LINK AL FILTRO ONLINE: https://www.pathofexile.com/account/view-profile/iCreppy-7252/item-filters 
+
+(actualizado: 27-11-2026)
 FILTRO ACTUALIZADO A LA 3.30.0
 
 NECESITAS LOS SONIDOS PARA USAR ESTE FILTRO
